@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💌 Página Especial 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<canvas id="fondoAnimado"></canvas>
+<script src="script.js"></script>
+
+<body>
+  <!-- Dedicatoria principal -->
+  <header class="inicio">
+    <h1>💌 Aquí va tu texto principal de dedicatoria 💌</h1>
+  </header>
+
+  <!-- Sección 1 -->
+  <section class="bloque derecha">
+    <div class="contenedor-imagen-texto izquierda">
+      <img src="img/ella_amanecer.jpeg" alt="Foto 1" class="imagen" onclick="window.open('dedicatoria1.html','_blank')">
+      <p> hola amor </p>
+    </div>
+  </section>
+
+  <!-- Sección 2 -->
+  <section class="bloque izquierda">
+    <div class="contenedor-imagen-texto derecha">
+      <img src="img/beso_pasillo.jpeg" alt="Foto 2" class="imagen" onclick="window.open('dedicatoria2.html','_blank')">
+      <p>holaaa</p>
+    </div>
+  </section>
+
+  <!-- Sección 3 -->
+  <section class="bloque derecha">
+    <div class="contenedor-imagen-texto izquierda">
+     <img src="img/los2_avilanoche.jpeg" alt="Foto 3" class="imagen" onclick="window.open('dedicatoria3.html','_blank')">
+    <p><!-- Aquí otro texto más --></p>
+    </div>
+    
+  </section>
+
+  <!-- Sección 4 -->
+  <section class="bloque izquierda">
+   <div class="contenedor-imagen-texto derecha">
+    <img src="img/elle_bebe.jpeg" alt="Foto 4" class="imagen" onclick="window.open('dedicatoria4.html','_blank')">
+      <p><!-- Aquí otro texto más --></p>
+    </div>
+  </section>
+
+
+   <!-- Sección 5 -->
+  <section class="bloque derecha">
+    <div class="contenedor-imagen-texto izquierda">
+     <img src="img/nala.jpeg" alt="Foto 5" class="imagen" onclick="window.open('dedicatoria5.html','_blank')">
+      <p><!-- Aquí otro texto más --></p>
+    </div>
+     
+  </section>
+
+   <!-- Sección 6 -->
+  <section class="bloque izquierda">
+    <div class="contenedor-imagen-texto derecha">
+    <img src="img/ella_linda.jpeg" alt="Foto 6" class="imagen" onclick="window.open('dedicatoria6.html','_blank')">
+      <p><!-- Aquí otro texto más --></p>
+    </div>
+  </section>
+
+   <!-- Sección 7 -->
+  <section class="bloque derecha">
+    <div class="contenedor-imagen-texto izquierda">
+      <img src="img/avila_los2depie.jpeg" alt="Foto 7" class="imagen" onclick="window.open('dedicatoria7.html','_blank')">
+    <p><!-- Aquí otro texto más --></p>
+    </div>
+     
+  </section>
+
+  <!-- Sección 8 -->
+  <section class="bloque izquierda">
+     <div class="contenedor-imagen-texto derecha">
+    <img src="img/brinca_este.jpeg" alt="Foto 8" class="imagen" onclick="window.open('dedicatoria8.html','_blank')">
+    <p><!-- Aquí otro texto más --></p>
+    </div>
+  </section>
+
+
+<script src="script.js"></script>
+
+<script>
+const audio = document.getElementById('audio');
+const playPauseBtn = document.getElementById('playPauseBtn');
+
+playPauseBtn.addEventListener('click', () => {
+  if (audio.paused) {
+    audio.play();
+    playPauseBtn.textContent = '⏸️ Pausar';
+  } else {
+    audio.pause();
+    playPauseBtn.textContent = '▶️ Reproducir';
+  }
+});
+</script>
+
+<!-- IMAGEN FINAL, TEXTO Y CANCION -->
+<div class="final-dedicatoria">
+  <img src="img/quince.jpeg" alt="Foto final especial" class="final-image">
+  
+  <p class="final-text">
+    Aquí puedes poner tu mensaje final, tu dedicatoria, lo que quieras escribir.
+  </p>
+
+  <audio controls class="final-audio">
+    <source src="musica/elvispresley.mp3" type="audio/mpeg">
+    Tu navegador no soporta el reproductor de audio.
+  </audio>
+</div>
+
+</body>
+</html>

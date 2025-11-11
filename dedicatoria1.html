@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dedicación 1</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sub-pagina.css">
+  <style>
+    /* Estilos exclusivos de esta subpágina para que sea simple */
+  
+   body {
+     color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px 20px;
+      opacity: 0;
+      animation: fadeIn 1s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+    .imagen-sub {
+      width: 200px;          /* tamaño más pequeño */
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      margin-bottom: 30px;
+    }
+
+    audio {
+      margin-bottom: 30px;
+      width: 80%;            /* reproductor más grande y centrado */
+    }
+
+    .dedicatoria-texto p {
+      font-size: 1.5em;      /* texto grande */
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;        /* centrado horizontal */
+    }
+
+   /* Botón para volver atrás */
+  .boton-volver {
+    display: inline-block;
+    margin-top: 40px;
+    background-color: #fff;
+    color: #800020;
+    padding: 10px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+
+  .boton-volver:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+  }
+  
+
+  </style>
+</head>
+<body class="subpage">
+
+  <!-- Imagen pequeña arriba -->
+  <img src="../img/ella_amanecer.jpeg" alt="Foto dedicada" class="imagen-sub">
+
+  <!-- Reproductor bonito -->
+<div class="reproductor">
+  <div class="info">
+    <h3>🌅 Una Mañana🌅 </h3>
+    <audio id="audio" src="../musica/josejose.mp3" controls></audio>
+  </div>
+</div>
+
+  <!-- Texto de dedicatoria -->
+  <div class="dedicatoria-texto">
+    <p><!-- Aquí escribe tu dedicatoria, mañana solo rellenas --></p>
+  </div>
+
+<a href="../index.html" class="boton-volver">← Volver a la página principal</a>
+
+<script>
+  // Crea 25 estrellitas aleatorias
+  for (let i = 0; i < 25; i++) {
+    const star = document.createElement('div');
+    star.classList.add('star');
+    star.style.left = Math.random() * 100 + 'vw';
+    star.style.animationDelay = Math.random() * 10 + 's';
+    star.style.setProperty('--dir', Math.random() > 0.5 ? 1 : -1);
+    document.body.appendChild(star);
+  }
+</script>
+
+</body>
+</html>
